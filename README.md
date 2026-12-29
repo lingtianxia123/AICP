@@ -38,4 +38,16 @@ To evaluate our model, simply set `pretrain_path` in `runs/test_AICP.sh` and exe
 runs/test_AICP.sh
 ```
 
-
+## Citation
+If this work is helpful for your research, please consider citing the following BibTeX entry.
+```
+@misc{meng2026highresolutionimageharmonizationadaptiveinterval,
+      title={High-Resolution Image Harmonization with Adaptive-Interval Color Transformation}, 
+      author={Quanling Meng and Qinglin Liu and Zonglin Li and Xiangyuan Lan and Shengping Zhang and Liqiang Nie},
+      year={2026},
+      eprint={2612.43679},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.43679}, 
+}
+```
